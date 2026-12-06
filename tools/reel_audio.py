@@ -67,6 +67,7 @@ def tick():
 
 def add(buf, x, at, g):
     i = int(at * SR)
+    if i < 0: x = x[-i:]; i = 0
     if i >= len(buf): return
     x = x[: len(buf) - i]; buf[i:i + len(x)] += x * g
 
