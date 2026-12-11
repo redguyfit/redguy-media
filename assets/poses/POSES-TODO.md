@@ -69,3 +69,5 @@ Equipment in black and dark grey only.
 20. **pump.png** — Front double biceps, arms visibly bigger, small cyan sparkle lines around the arms.
 21. **stretch.png** — Doorway-style chest stretch: one forearm on a black vertical post, chest turned away. Side view.
 22. **wrist.png** — Standing, holding one wrist with the other hand, looking at it. Front view.
+23. **sore-elbow.png** (needed 10 Dec for post 013; used sore-shoulder) — Standing, front three-quarter view, one hand holding the opposite elbow, wincing, small red pain bolts at the elbow.
+24. **skull-crusher.png** (needed 10 Dec for post 013) — Lying on a flat bench, side view, EZ bar lowered behind the top of the head, elbows pointing up, upper arms slightly angled back.
