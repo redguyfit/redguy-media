@@ -71,3 +71,6 @@ Equipment in black and dark grey only.
 22. **wrist.png** — Standing, holding one wrist with the other hand, looking at it. Front view.
 23. **sore-elbow.png** (needed 10 Dec for post 013; used sore-shoulder) — Standing, front three-quarter view, one hand holding the opposite elbow, wincing, small red pain bolts at the elbow.
 24. **skull-crusher.png** (needed 10 Dec for post 013) — Lying on a flat bench, side view, EZ bar lowered behind the top of the head, elbows pointing up, upper arms slightly angled back.
+25. **squat.png** (needed 11 Dec for post 014 skinny legs; used dumbbell) — Barbell back squat. Side view, bottom of the rep: thighs just below parallel, bar on upper back, chest up, heels flat.
+26. **rdl.png** (needed 11 Dec for post 014; used point) — Romanian deadlift. Side view, hinged at the hips with a flat back, slight knee bend, barbell at mid-shin close to the legs.
+27. **calf-raise.png** (needed 11 Dec for post 014; used shoulder-press-standing in the Reel, no pose on the slide) — Standing calf raise on a step edge, side view, heels high, holding one dumbbell at the side.
