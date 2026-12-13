@@ -39,9 +39,9 @@ Equipment in black and dark grey only.
    Wide grip, bar pulled down to the upper chest, chest up, elbows down and back.
 9. **pull-up.png** — Pull-up. Hanging from a bar, front view, overhand grip a bit wider than shoulders. Top of the rep:
    chin above the bar, legs straight or slightly crossed.
-10. **cable-row.png** — Seated cable row. Sitting on the floor platform, feet on the foot plate, side view. Handle pulled
+10. **cable-row.png** (needed again 12 Dec for post 015 rows) — Seated cable row. Sitting on the floor platform, feet on the foot plate, side view. Handle pulled
     to the stomach, torso upright, elbows behind the body, chest up.
-11. **db-row.png** — One-arm dumbbell row. One knee and one hand on a flat bench, side view, back flat. Working arm pulls
+11. **db-row.png** (needed 12 Dec for post 015 chest-supported / one-arm row) — One-arm dumbbell row. One knee and one hand on a flat bench, side view, back flat. Working arm pulls
     the dumbbell to the hip, elbow pointing up and back.
 12. **rear-delt-fly.png** — Bent-over rear delt fly. Standing, hinged at the hips with a flat back, front three-quarter view.
     Arms raised out to the sides, dumbbells at shoulder height, elbows slightly bent.
@@ -74,3 +74,4 @@ Equipment in black and dark grey only.
 25. **squat.png** (needed 11 Dec for post 014 skinny legs; used dumbbell) — Barbell back squat. Side view, bottom of the rep: thighs just below parallel, bar on upper back, chest up, heels flat.
 26. **rdl.png** (needed 11 Dec for post 014; used point) — Romanian deadlift. Side view, hinged at the hips with a flat back, slight knee bend, barbell at mid-shin close to the legs.
 27. **calf-raise.png** (needed 11 Dec for post 014; used shoulder-press-standing in the Reel, no pose on the slide) — Standing calf raise on a step edge, side view, heels high, holding one dumbbell at the side.
+28. **sore-back.png** (needed 12 Dec for post 015 lower back on rows; used sore-shoulder) — Standing, side three-quarter view, one hand pressed on the lower back, slight lean forward, wincing, small red pain bolts at the lower back.
