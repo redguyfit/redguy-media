@@ -75,3 +75,5 @@ Equipment in black and dark grey only.
 26. **rdl.png** (needed 11 Dec for post 014; used point) — Romanian deadlift. Side view, hinged at the hips with a flat back, slight knee bend, barbell at mid-shin close to the legs.
 27. **calf-raise.png** (needed 11 Dec for post 014; used shoulder-press-standing in the Reel, no pose on the slide) — Standing calf raise on a step edge, side view, heels high, holding one dumbbell at the side.
 28. **sore-back.png** (needed 12 Dec for post 015 lower back on rows; used sore-shoulder) — Standing, side three-quarter view, one hand pressed on the lower back, slight lean forward, wincing, small red pain bolts at the lower back.
+29. **band-pull-apart.png** (needed 13 Dec for post 016 posture; used dumbbell/point) — Standing, front view, arms straight out in front at chest height, light resistance band (black) stretched wide, shoulder blades squeezed, chest up.
+30. **hunched.png** (needed 13 Dec for post 016; used crossed) — Standing, side view, rounded shoulders and head pushed forward, looking at a phone in one hand, slightly sad face.
