@@ -1,4 +1,26 @@
-# RedGuy daily pipeline (Phase 1)
+# RedGuy daily pipeline
+
+## CURRENT MODE: Phase 2 — Reels only (Henere, 15 Dec 2026). This section overrides everything below.
+Why: last 30 days, carousels reached 0–1 accounts each; the one Reel posted (17 Nov) reached 105.
+- No more carousels and no carousel stories until Henere says otherwise. Do not schedule any `create_carousel_post` or `create_story`.
+- One Reel a day. Henere posts it himself in the Instagram app with a trending sound. Never auto-publish it
+  (only exception: he says "post son RedGuy" for that Reel → `create_video_post` with reel-beat.mp4 as in step 9).
+- Evening run (Phase 2), replacing steps 0–9 below:
+  0. Backlog: check via Windsor (get_data, media_type REELS, last 3 days) whether yesterday's Reel was posted. If not, say so in
+     tonight's message (one line) and still make the new Reel.
+  1–2. Same as below: next queue topic, 2–4 practical fixes, read the last 3 posts' reel-caption.txt and log rows to avoid repeats.
+  3. Skip slides. Build the Reel (step 5b below and the "Reels" rules): silent `reel.mp4` + `reel-beat.mp4`, 7–12 s, hook ≤ 6 words in
+     the first 0.5 s, ~1 s cuts, payoff before 6 s, clean loop. Check a frame every ~1.5 s. Vary layout, colours and poses vs the last Reels.
+  4. Write `post-NNN/reel-caption.txt` (hook line with searchable words, 1–2 lines of fix, "Follow @redguy.fit for more.", 3–5 hashtags;
+     wording must differ from the last 3).
+  5. Search this week's trending Instagram Reels sounds (pages you opened) and pick 2–3 that fit.
+  6. Commit and push. Send Henere reel.mp4 (SendUserFile), the caption and the sounds (SendUserMessage, short French), and a
+     PushNotification: "Reel du jour prêt — poste-le avec un son tendance (meilleur créneau : demain matin)."
+  7. send_later 07:00 Tahiti next day: short reminder with the Reel again, only if it is not already posted (check via Windsor).
+  8. Log in `content/log.md`: number, topic, "Reel sent to Henere <date>", sounds proposed, layout/poses. Push.
+- Sundays: weekly stats (step 10) now compare Reels week over week (reach, views, saves, shares, follows) and note days with no Reel posted.
+
+## Phase 1 (paused 15 Dec 2026) — kept for reference
 
 Runbook for the daily scheduled task. Phase 1 = 1 carousel a day at 07:00 Tahiti + 2 stories (07:00 and 12:00) + 1 Reel at 18:00.
 Owner: Henere.
