@@ -12,6 +12,12 @@ illustration, bold black outlines, cel shading, same proportions and line weight
 all equipment visible, nothing cropped. Transparent background, no floor, no shadow box, no text, no logo.
 Equipment in black and dark grey only.
 
+## Muscle highlight busts (17 Dec, from sheet)
+✅ muscle-chest, muscle-traps (back), muscle-lats (back), muscle-side-delts, muscle-biceps, muscle-forearms, muscle-quads, muscle-calves (back), muscle-abs. Small (~130×355): use at most ~500 px tall.
+Still missing: **muscle-triceps** (back view; the sheet's front-view triceps bust had no visible tint) and **muscle-hamstrings** (back view).
+
+Sheets: several poses on one transparent PNG can be split with `python3 -I tools/split_sheet.py sheet.png assets/poses name1 name2 …` (row by row, left to right; "-" skips one).
+
 ## Push
 
 1. ✅ **incline-press.png** — Incline dumbbell press. Lying on a black adjustable bench set at about 30°, three-quarter
@@ -19,19 +25,20 @@ Equipment in black and dark grey only.
    forearms vertical, feet flat on the floor.
 2. ✅ **bench-press.png** (17 Nov; bar sits a bit high, over the upper chest) — Barbell bench press. Lying on a flat bench, side view. Bar lowered to mid-chest, hands a bit
    wider than shoulders, plates on both ends, feet planted. No rack uprights in front of his face.
-3. **shoulder-press.png** — Seated dumbbell shoulder press. Sitting upright on a bench with a vertical back pad, front
+3. ✅ **shoulder-press.png** (17 Dec, from sheet) — Seated dumbbell shoulder press. Sitting upright on a bench with a vertical back pad, front
    three-quarter view. Arms fully extended overhead, dumbbells above the shoulders, slightly in front of the head.
-4. **lateral-raise.png** — Dumbbell lateral raise. Standing, front view. Arms raised out to the sides to shoulder height,
+4. ✅ **lateral-raise.png** (17 Dec, from sheet) — Dumbbell lateral raise. Standing, front view. Arms raised out to the sides to shoulder height,
    elbows slightly bent, dumbbells level with the shoulders, torso straight. Arms almost straight, forming a T with the body;
    dumbbells out at the sides, NOT above the head (17 Nov attempt came out as a press → saved as shoulder-press-standing.png).
    Extra: ✅ **seated-press.png** (17 Dec) — seated on a high-incline bench (~60°), dumbbells at shoulder height, elbows at 90° (bottom of a seated shoulder press / high-incline press). Wide pose (566×637), size it by width.
+   Extra: ✅ **incline-press-2.png**, **bench-press-2.png**, **shoulder-press-standing-2.png** (17 Dec, from sheet) — alternative versions.
    Extra: ✅ **shoulder-press-standing.png** (17 Nov) — standing dumbbell press, elbows at 90°, dumbbells at head height.
-5. **dips.png** — Parallel bar dips (bodyweight, no belt or plate). Front three-quarter view. Bottom of the rep: arms bent
+5. ✅ **dips.png** (17 Dec, from sheet) — Parallel bar dips (bodyweight, no belt or plate). Front three-quarter view. Bottom of the rep: arms bent
    to about 90°, torso leaning slightly forward, knees bent with feet crossed behind.
-6. ✅ **overhead-triceps.png** (17 Dec; rope held above/in front of the head with elbows flared, facing the viewer, not the stretched behind-the-head position — fine as a generic cable-triceps pose; regenerate for a true overhead extension) — Overhead cable triceps extension. Standing facing away from a cable machine, staggered
+6. ✅ **overhead-triceps.png** (17 Dec, from sheet; correct stretched position). The first attempt is kept as **cable-rope-overhead.png** (rope above the head, elbows flared, generic cable pose) — Overhead cable triceps extension. Standing facing away from a cable machine, staggered
    stance, side view. Rope behind the head, elbows pointing up beside the ears, arms bent (stretched position).
    Cable column can be simplified to a single black pole with a pulley.
-7. **triceps-pushdown.png** — Cable triceps pushdown. Standing facing a cable pulley, side view. Rope pushed down,
+7. ✅ **triceps-pushdown.png** (17 Dec, from sheet) — Cable triceps pushdown. Standing facing a cable pulley, side view. Rope pushed down,
    arms straight, elbows pinned at the sides, slight forward lean.
 
 ## Pull

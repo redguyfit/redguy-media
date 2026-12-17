@@ -87,7 +87,7 @@ himself in the app with a trending sound (send him the silent reel.mp4, reel-cap
 - `assets/poses/` crossed, point, thumbsdown, thumbsup, flex, dumbbell, eating (transparent PNG). `assets/avatar.png`.
 - `post-NNN/` one folder per post: `slides/NN-name.dc.html`, rendered `01.jpg…`, `story.jpg`, `story2.jpg`, `caption.txt`.
 - `content/queue.md` topics in order. `content/log.md` what was made, approved, published.
-- `tools/render.py` renderer (see its docstring).
+- `tools/render.py` renderer (see its docstring). `tools/split_sheet.py` splits a sheet of poses into one PNG each.
 - `tools/reel.py` Reel renderer (1080x1920 MP4, 16 s) with `tools/reel_audio.py` (original synthesized beat + synced effects, no licensing issues). Example: `post-002/reel/reel.html`.
 
 ## Evening run (daily, ~16:45 Tahiti): make tomorrow's post
