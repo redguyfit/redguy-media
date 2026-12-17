@@ -26,6 +26,7 @@ Why: last 30 days, carousels reached 0–1 accounts each; the one Reel posted (1
      Bold but true: plain coaching knowledge, no invented numbers, never shaming.
   c. Open loop on the claim scene: a pill teasing the payoff ("#4 = the one nobody does ↓"), so they wait for it.
   d. Payoff last: the strongest fix comes last with a badge ("THE ONE THAT UNSTICKS IT"), then the CTA.
+  e. Caption: first line = the same bold claim, alone (Henere, 17 Dec 2026). The searchable problem words open the second paragraph.
 - Readability (Henere, 17 Dec 2026): 6–7 scenes, ~1.9 s per fix scene, 2–2.4 s for claim/payoff/CTA, 13–16 s total
   (overrides "7–12 s" and "~1 s cuts" below). Max ~6 words per scene, text in a card clear of the watermark.
 - Sounds (Henere, 17 Dec 2026): prefer gym sounds (hype, phonk, motivation) from pages you opened; seasonal hits only as a fallback.
