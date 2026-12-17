@@ -79,3 +79,4 @@ Equipment in black and dark grey only.
 30. **hunched.png** (needed 13 Dec for post 016; used crossed) — Standing, side view, rounded shoulders and head pushed forward, looking at a phone in one hand, slightly sad face.
 31. **farmer-carry.png** (needed 14 Dec for post 017 grip; used dumbbell) — Walking, side three-quarter view, a heavy dumbbell in each hand at the sides, chest up, shoulders back, determined face.
 32. **dead-hang.png** (needed 14 Dec for post 017 grip; used flex) — Hanging from a black pull-up bar with straight arms, front view, feet off the ground, forearms tense.
+33. **push-up-fists.png** (needed 16 Dec for Reel 019 wrists; used dumbbell) — Push-up position, side three-quarter view, on closed fists (knuckles down), body straight, wrists straight in line with forearms.
