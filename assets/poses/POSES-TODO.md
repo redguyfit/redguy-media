@@ -27,7 +27,7 @@ Equipment in black and dark grey only.
    Extra: ✅ **shoulder-press-standing.png** (17 Nov) — standing dumbbell press, elbows at 90°, dumbbells at head height.
 5. **dips.png** — Parallel bar dips (bodyweight, no belt or plate). Front three-quarter view. Bottom of the rep: arms bent
    to about 90°, torso leaning slightly forward, knees bent with feet crossed behind.
-6. **overhead-triceps.png** — Overhead cable triceps extension. Standing facing away from a cable machine, staggered
+6. ✅ **overhead-triceps.png** (17 Dec; rope held above/in front of the head with elbows flared, facing the viewer, not the stretched behind-the-head position — fine as a generic cable-triceps pose; regenerate for a true overhead extension) — Overhead cable triceps extension. Standing facing away from a cable machine, staggered
    stance, side view. Rope behind the head, elbows pointing up beside the ears, arms bent (stretched position).
    Cable column can be simplified to a single black pole with a pulley.
 7. **triceps-pushdown.png** — Cable triceps pushdown. Standing facing a cable pulley, side view. Rope pushed down,
