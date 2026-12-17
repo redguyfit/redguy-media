@@ -18,6 +18,17 @@ Why: last 30 days, carousels reached 0–1 accounts each; the one Reel posted (1
      PushNotification: "Reel du jour prêt — poste-le avec un son tendance (meilleur créneau : demain matin)."
   7. send_later 07:00 Tahiti next day: short reminder with the Reel again, only if it is not already posted (check via Windsor).
   8. Log in `content/log.md`: number, topic, "Reel sent to Henere <date>", sounds proposed, layout/poses. Push.
+- Hook + claim + payoff (Henere, 17 Dec 2026) — every Reel, the "wow" so people stay:
+  a. Hook (0–2.8 s) is a visual pattern interrupt, not a plain title card: a mini story told in stacked lines that slam in with
+     screen shake (e.g. "Week 1 · 80 kg / Week 4 · 80 kg / Week 8 · 80 kg"), then a big rotated STAMP word with a 1-frame white flash
+     ("STUCK?"). Text already on screen at frame 0 (it is the thumbnail). Reuse the .shk/.slam/.stamp/.flash CSS from post-021/reel/reel.html.
+  b. Bold claim right after (≈2 s, own scene): one contrarian, confident line that reframes the problem ("Your chest isn't weak. Your plan is.").
+     Bold but true: plain coaching knowledge, no invented numbers, never shaming.
+  c. Open loop on the claim scene: a pill teasing the payoff ("#4 = the one nobody does ↓"), so they wait for it.
+  d. Payoff last: the strongest fix comes last with a badge ("THE ONE THAT UNSTICKS IT"), then the CTA.
+- Readability (Henere, 17 Dec 2026): 6–7 scenes, ~1.9 s per fix scene, 2–2.4 s for claim/payoff/CTA, 13–16 s total
+  (overrides "7–12 s" and "~1 s cuts" below). Max ~6 words per scene, text in a card clear of the watermark.
+- Sounds (Henere, 17 Dec 2026): prefer gym sounds (hype, phonk, motivation) from pages you opened; seasonal hits only as a fallback.
 - Sundays: weekly stats (step 10) now compare Reels week over week (reach, views, saves, shares, follows) and note days with no Reel posted.
 
 ## Phase 1 (paused 15 Dec 2026) — kept for reference
