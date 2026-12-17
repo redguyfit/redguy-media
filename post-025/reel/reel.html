@@ -1,0 +1,97 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Archivo Black';src:url('../../tools/archivo-black.woff2') format('woff2');}
+*{box-sizing:border-box}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#F5F3EE;font-family:Inter,sans-serif;color:#111}
+.scene{position:absolute;inset:0;opacity:0;animation:show var(--d) linear var(--s) both}
+@keyframes show{0%{opacity:0}0.1%{opacity:1}99.9%{opacity:1}100%{opacity:0}}
+.h{font-family:'Archivo Black',sans-serif;text-transform:uppercase;line-height:1.02}
+.red{color:#EF2020}
+.pose{position:absolute;animation:zoom .4s cubic-bezier(.2,1.5,.4,1) var(--ps) both}
+@keyframes zoom{from{transform:scale(.55) scaleX(var(--m,1));opacity:0}to{transform:scaleX(var(--m,1));opacity:1}}
+.pop{animation:pop .35s cubic-bezier(.2,1.6,.4,1) var(--w) both}
+@keyframes pop{from{transform:scale(0);opacity:0}to{transform:none;opacity:1}}
+.txt{position:absolute;left:100px;right:140px;top:230px;text-align:center;font-size:100px}
+.num{position:absolute;left:50%;top:110px;margin-left:-60px;width:120px;height:120px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black';font-size:64px;border:8px solid currentColor}
+.txt.low{top:330px}
+.wm{position:absolute;left:88px;bottom:330px;display:flex;align-items:center;gap:20px;z-index:5}
+.wm img{width:96px;height:96px}
+.wm div{font-family:'Archivo Black';font-size:40px}
+.bar{position:absolute;left:0;bottom:0;height:14px;background:#06B6D4;animation:bar 15.5s linear 0s both;z-index:6}
+@keyframes bar{from{width:0}to{width:1080px}}
+
+.pose{animation:slide .45s cubic-bezier(.2,1.3,.4,1) var(--ps) both}
+@keyframes slide{from{transform:translateX(var(--fx)) scaleX(var(--m,1));opacity:0}to{transform:scaleX(var(--m,1));opacity:1}}
+.card{position:absolute;left:88px;right:120px;top:1090px;border-radius:36px;padding:34px 40px;font-size:82px;text-align:left}
+.chip{position:absolute;left:88px;top:100px;font-family:'Archivo Black';font-size:44px;padding:10px 28px;border-radius:999px;border:6px solid currentColor}
+
+.shk{position:absolute;inset:0;animation:shake .28s linear var(--k) both}
+.shk.big{animation-name:shakebig;animation-duration:.4s}
+@keyframes shake{0%,100%{transform:none}20%{transform:translate(-14px,8px)}40%{transform:translate(12px,-10px)}60%{transform:translate(-8px,6px)}80%{transform:translate(6px,-4px)}}
+@keyframes shakebig{0%,100%{transform:none}15%{transform:translate(-30px,18px) rotate(-1deg)}35%{transform:translate(26px,-20px) rotate(1deg)}55%{transform:translate(-18px,12px)}75%{transform:translate(10px,-8px)}}
+.slam{animation:slam .25s cubic-bezier(.3,1.4,.5,1) var(--w) both}
+@keyframes slam{from{transform:scale(3) rotate(var(--r,0deg));opacity:0}to{transform:scale(1) rotate(var(--r,0deg));opacity:1}}
+.wk{position:absolute;left:88px;right:120px;text-align:center;font-size:92px;color:#fff}
+.stamp{position:absolute;left:50%;margin-left:-330px;width:660px;top:520px;text-align:center;font-size:150px;color:#EF2020;border:12px solid #EF2020;border-radius:24px;padding:6px 0 16px;background:#111;--r:-7deg}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;animation:flash .18s linear var(--f) forwards;z-index:9}
+@keyframes flash{0%{opacity:.85}100%{opacity:0}}
+</style><style>
+.badge{position:absolute;left:88px;right:120px;top:1000px;text-align:center;font-family:'Archivo Black';font-size:46px;color:#111;background:#06B6D4;border-radius:999px;padding:14px 0}
+.loop{position:absolute;left:88px;right:120px;top:1420px;text-align:center;font-size:44px;font-weight:800;color:#fff}
+</style>
+</head><body>
+<div class="bar"></div>
+
+
+<div class="scene" style="--s:-0.01s;--d:2.81s;background:#111">
+ <div class="shk" style="--k:0.0s"><div class="shk" style="--k:0.4s"><div class="shk" style="--k:0.8s"><div class="shk big" style="--k:1.4s">
+  <img class="pose" src="../../assets/poses/muscle-traps.png" style="--ps:0.0s;--fx:0px;position:absolute;height:660px;left:50%;margin-left:-127px;top:800px">
+  <div class="h wk slam" style="--w:-0.12s;top:150px">Raise 1 · <span class="red">traps</span></div>
+  <div class="h wk slam" style="--w:0.4s;top:270px">Raise 2 · <span class="red">traps</span></div>
+  <div class="h wk slam" style="--w:0.8s;top:390px">Raise 3 · <span class="red">traps</span></div>
+  <div class="h stamp slam" style="--w:1.4s;font-size:96px;width:780px;margin-left:-410px;padding:14px 0 22px;--r:6deg">Shrugging?</div>
+  <div class="tag pop" style="--w:1.9s;position:absolute;left:50%;margin-left:-230px;width:460px;text-align:center;top:735px;background:#06B6D4;color:#111;font-size:50px;font-family:'Archivo Black'">WAIT FOR IT &darr;</div>
+ </div></div></div></div>
+ <div class="flash" style="--f:1.4s"></div>
+</div>
+
+<div class="scene" style="--s:2.8s;--d:2.2s;background:#06B6D4">
+  <img class="pose" src="../../assets/poses/crossed.png" style="--ps:2.8s;--fx:-700px;position:absolute;height:860px;left:240px;top:120px">
+  <div class="h pop card" style="--w:2.85s;background:#111;top:1010px"><span style="color:#fff">Lift lighter.</span><br><span style="color:#EF2020">Look wider.</span></div>
+  <div class="badge pop" style="--w:3.5s;top:1340px;background:#fff">#4 = the cue that fixes it &darr;</div>
+</div>
+<div class="scene" style="--s:5.0s;--d:1.9s;background:#F5F3EE">
+  <div class="chip pop" style="--w:5.0s;color:#111">1/4</div>
+  <img class="pose" src="../../assets/poses/dumbbell.png" style="--ps:5.0s;--fx:700px;position:absolute;height:900px;left:240px;top:150px;--m:-1">
+  <div class="h pop card" style="--w:5.05s;background:#111"><span style="color:#fff">Drop the weight,</span><br><span style="color:#06B6D4">slow it down</span></div>
+</div>
+<div class="scene" style="--s:6.9s;--d:1.9s;background:#111">
+  <div class="chip pop" style="--w:6.9s;color:#fff">2/4</div>
+  <img class="pose" src="../../assets/poses/muscle-traps.png" style="--ps:6.9s;--fx:-700px;position:absolute;height:840px;left:50%;margin-left:-160px;top:170px">
+  <div class="h pop card" style="--w:6.95s;background:#fff"><span style="color:#111">Shoulders down,</span><br><span style="color:#EF2020">neck long</span></div>
+</div>
+<div class="scene" style="--s:8.8s;--d:1.9s;background:#EF2020">
+  <div class="chip pop" style="--w:8.8s;color:#fff">3/4</div>
+  <img class="pose" src="../../assets/poses/point.png" style="--ps:8.8s;--fx:700px;position:absolute;height:900px;left:230px;top:150px;--m:-1">
+  <div class="h pop card" style="--w:8.85s;background:#111"><span style="color:#fff">Lean forward</span><br><span style="color:#06B6D4">a little</span></div>
+</div>
+<div class="scene" style="--s:10.7s;--d:2.4s;background:#111">
+  <div class="chip pop" style="--w:10.7s;color:#fff">4/4</div>
+  <img class="pose" src="../../assets/poses/lateral-raise.png" style="--ps:10.7s;--fx:-700px;position:absolute;height:860px;left:50%;margin-left:-240px;top:150px">
+  <div class="h pop card" style="--w:10.75s;background:#fff;top:1060px"><span style="color:#111">Push the weights</span><br><span style="color:#EF2020">OUT, not up</span></div>
+  <div class="badge pop" style="--w:10.9s;top:960px">THE CUE THAT FIXES IT</div>
+</div>
+<div class="scene" style="--s:13.1s;--d:2.4s;background:#F5F3EE">
+  <img class="pose" src="../../assets/poses/muscle-side-delts.png" style="--ps:13.1s;--fx:700px;position:absolute;height:840px;left:50%;margin-left:-160px;top:150px">
+  <div class="h pop card" style="--w:13.15s;background:#111;top:1020px"><span style="color:#fff">Delts on. Traps off.</span><br><span style="color:#EF2020">Follow @redguy.fit</span></div>
+</div>
+<div class="wm"><img src="../../assets/avatar.png"><div><span class="red">RED</span><span id="guy">GUY</span></div></div>
+<script>
+const darks=[[0, 2800], [2800, 5000], [6900, 8800], [8800, 10700], [10700, 13100]];
+const reds=[[8800, 10700]];
+window.setT=function(ms){document.getAnimations().forEach(a=>{a.pause();a.currentTime=ms;});
+document.getElementById('guy').style.color=darks.some(([a,b])=>ms>=a&&ms<b)?'#fff':'#111';
+document.querySelector('.wm .red').style.color=reds.some(([a,b])=>ms>=a&&ms<b)?'#111':'#EF2020';};
+</script></body></html>
