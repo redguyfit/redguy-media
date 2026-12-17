@@ -25,20 +25,21 @@ Sheets: several poses on one transparent PNG can be split with `python3 -I tools
    forearms vertical, feet flat on the floor.
 2. ✅ **bench-press.png** (17 Nov; bar sits a bit high, over the upper chest) — Barbell bench press. Lying on a flat bench, side view. Bar lowered to mid-chest, hands a bit
    wider than shoulders, plates on both ends, feet planted. No rack uprights in front of his face.
-3. ✅ **shoulder-press.png** (17 Dec, from sheet) — Seated dumbbell shoulder press. Sitting upright on a bench with a vertical back pad, front
+3. ✅ **shoulder-press.png** (17 Dec, hi-res single) — Seated dumbbell shoulder press. Sitting upright on a bench with a vertical back pad, front
    three-quarter view. Arms fully extended overhead, dumbbells above the shoulders, slightly in front of the head.
 4. ✅ **lateral-raise.png** (17 Dec, from sheet) — Dumbbell lateral raise. Standing, front view. Arms raised out to the sides to shoulder height,
    elbows slightly bent, dumbbells level with the shoulders, torso straight. Arms almost straight, forming a T with the body;
    dumbbells out at the sides, NOT above the head (17 Nov attempt came out as a press → saved as shoulder-press-standing.png).
    Extra: ✅ **seated-press.png** (17 Dec) — seated on a high-incline bench (~60°), dumbbells at shoulder height, elbows at 90° (bottom of a seated shoulder press / high-incline press). Wide pose (566×637), size it by width.
-   Extra: ✅ **incline-press-2.png**, **bench-press-2.png**, **shoulder-press-standing-2.png** (17 Dec, from sheet) — alternative versions.
+   Extra: ✅ **incline-press-2.png**, **bench-press-2.png** (17 Dec, from sheet, small) and **shoulder-press-standing-2.png** (17 Dec, hi-res) — alternative versions.
+   Extra: ✅ **bench-press-top.png** (17 Dec, hi-res) — barbell bench press, top of the rep, arms extended. Wide pose (540×482): size it by width.
    Extra: ✅ **shoulder-press-standing.png** (17 Nov) — standing dumbbell press, elbows at 90°, dumbbells at head height.
-5. ✅ **dips.png** (17 Dec, from sheet) — Parallel bar dips (bodyweight, no belt or plate). Front three-quarter view. Bottom of the rep: arms bent
+5. ✅ **dips.png** (17 Dec, hi-res single; top of the rep, arms straight — a bottom-of-rep version is still wanted) — Parallel bar dips (bodyweight, no belt or plate). Front three-quarter view. Bottom of the rep: arms bent
    to about 90°, torso leaning slightly forward, knees bent with feet crossed behind.
 6. ✅ **overhead-triceps.png** (17 Dec, from sheet; correct stretched position). The first attempt is kept as **cable-rope-overhead.png** (rope above the head, elbows flared, generic cable pose) — Overhead cable triceps extension. Standing facing away from a cable machine, staggered
    stance, side view. Rope behind the head, elbows pointing up beside the ears, arms bent (stretched position).
    Cable column can be simplified to a single black pole with a pulley.
-7. ✅ **triceps-pushdown.png** (17 Dec, from sheet) — Cable triceps pushdown. Standing facing a cable pulley, side view. Rope pushed down,
+7. ✅ **triceps-pushdown.png** (17 Dec, hi-res single) — Cable triceps pushdown. Standing facing a cable pulley, side view. Rope pushed down,
    arms straight, elbows pinned at the sides, slight forward lean.
 
 ## Pull
