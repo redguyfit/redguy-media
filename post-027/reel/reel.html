@@ -1,0 +1,157 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Archivo Black';src:url('../../tools/archivo-black.woff2') format('woff2');}
+*{box-sizing:border-box}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#F5F3EE;font-family:Inter,sans-serif;color:#111}
+.scene{position:absolute;inset:0;opacity:0;animation:show var(--d) linear var(--s) both}
+@keyframes show{0%{opacity:0}0.1%{opacity:1}99.9%{opacity:1}100%{opacity:0}}
+.h{font-family:'Archivo Black',sans-serif;text-transform:uppercase;line-height:1.02}
+.red{color:#EF2020}
+.pose{position:absolute;animation:zoom .4s cubic-bezier(.2,1.5,.4,1) var(--ps) both}
+@keyframes zoom{from{transform:scale(.55) scaleX(var(--m,1));opacity:0}to{transform:scaleX(var(--m,1));opacity:1}}
+.pop{animation:pop .35s cubic-bezier(.2,1.6,.4,1) var(--w) both}
+@keyframes pop{from{transform:scale(0);opacity:0}to{transform:none;opacity:1}}
+.txt{position:absolute;left:100px;right:140px;top:230px;text-align:center;font-size:100px}
+.num{position:absolute;left:50%;top:110px;margin-left:-60px;width:120px;height:120px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black';font-size:64px;border:8px solid currentColor}
+.txt.low{top:330px}
+.wm{position:absolute;left:88px;bottom:330px;display:flex;align-items:center;gap:20px;z-index:5}
+.wm img{width:96px;height:96px}
+.wm div{font-family:'Archivo Black';font-size:40px}
+.bar{position:absolute;left:0;bottom:0;height:14px;background:#06B6D4;animation:bar 15.5s linear 0s both;z-index:6}
+@keyframes bar{from{width:0}to{width:1080px}}
+
+.pose{animation:slide .45s cubic-bezier(.2,1.3,.4,1) var(--ps) both}
+@keyframes slide{from{transform:translateX(var(--fx)) scaleX(var(--m,1));opacity:0}to{transform:scaleX(var(--m,1));opacity:1}}
+.card{position:absolute;left:88px;right:120px;top:1090px;border-radius:36px;padding:34px 40px;font-size:82px;text-align:left}
+.chip{position:absolute;left:88px;top:100px;font-family:'Archivo Black';font-size:44px;padding:10px 28px;border-radius:999px;border:6px solid currentColor}
+
+.shk{position:absolute;inset:0;animation:shake .28s linear var(--k) both}
+.shk.big{animation-name:shakebig;animation-duration:.4s}
+@keyframes shake{0%,100%{transform:none}20%{transform:translate(-14px,8px)}40%{transform:translate(12px,-10px)}60%{transform:translate(-8px,6px)}80%{transform:translate(6px,-4px)}}
+@keyframes shakebig{0%,100%{transform:none}15%{transform:translate(-30px,18px) rotate(-1deg)}35%{transform:translate(26px,-20px) rotate(1deg)}55%{transform:translate(-18px,12px)}75%{transform:translate(10px,-8px)}}
+.slam{animation:slam .25s cubic-bezier(.3,1.4,.5,1) var(--w) both}
+@keyframes slam{from{transform:scale(3) rotate(var(--r,0deg));opacity:0}to{transform:scale(1) rotate(var(--r,0deg));opacity:1}}
+.wk{position:absolute;left:88px;right:120px;text-align:center;font-size:92px;color:#fff}
+.stamp{position:absolute;left:50%;margin-left:-330px;width:660px;top:520px;text-align:center;font-size:150px;color:#EF2020;border:12px solid #EF2020;border-radius:24px;padding:6px 0 16px;background:#111;--r:-7deg}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;animation:flash .18s linear var(--f) forwards;z-index:9}
+@keyframes flash{0%{opacity:.85}100%{opacity:0}}
+</style><style>
+.badge{position:absolute;left:88px;right:120px;top:1000px;text-align:center;font-family:'Archivo Black';font-size:46px;color:#111;background:#06B6D4;border-radius:999px;padding:14px 0}
+.loop{position:absolute;left:88px;right:120px;top:1420px;text-align:center;font-size:44px;font-weight:800;color:#fff}
+</style>
+<style>
+.scene{animation:show2 var(--d) linear var(--s) none}
+@keyframes show2{from{opacity:1}to{opacity:1}}
+.day{position:absolute;left:88px;font-size:94px;color:#111;background:#fff;border:8px solid #111;border-radius:24px;padding:6px 30px 14px;white-space:nowrap}
+.card{text-align:center;font-size:70px;white-space:nowrap;padding:34px 20px 40px;line-height:1.12}
+.card.top{top:250px}
+.badge.b{top:560px}
+</style></style><style>
+/* 027: big disc in the middle, animated squat rig inside, headline split above and below the disc */
+.disc{position:absolute;left:110px;top:375px;width:860px;height:860px;border-radius:50%}
+.rig{position:absolute;left:40px;top:250px;width:1000px;height:1000px;overflow:visible}
+.a,.b{position:absolute;left:80px;right:100px;text-align:center;white-space:nowrap;line-height:1.05}
+.a{top:150px;font-size:92px}.b{top:1275px;font-size:84px}
+.k{position:absolute;left:84px;top:330px;width:190px;height:190px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black';font-size:78px;border:10px solid #111;background:#fff;color:#111;z-index:3}
+.tg{position:absolute;left:50%;transform:translateX(-50%);font-family:'Archivo Black';font-size:42px;padding:12px 34px;border-radius:999px;white-space:nowrap}
+.kg{position:absolute;left:88px;font-size:84px;color:#fff;background:#111;border-radius:22px;padding:4px 30px 14px;white-space:nowrap;--r:-3deg;transform-origin:0 50%}
+.cnt{position:absolute;right:84px;width:130px;height:130px;border-radius:50%;background:#111;color:#fff;border:8px solid #fff;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black';font-size:68px;z-index:4}
+.pose{z-index:2}
+</style></head><body><div class="bar"></div>
+<div class="scene" style="--s:-0.01s;--d:2.81s;background:#EF2020">
+<div class="shk" style="--k:0s"><div class="shk" style="--k:.45s"><div class="shk" style="--k:.9s"><div class="shk big" style="--k:1.5s">
+<div class="disc" style="background:#F5F3EE;left:200px;top:470px"></div><div style="position:absolute;inset:0;transform:translate(110px,90px)"><svg class="rig" id="r1" viewBox="0 0 1000 1000"></svg></div>
+<div class="h" style="position:absolute;left:88px;top:110px;font-size:118px;color:#fff;white-space:nowrap">Squat day</div>
+<div class="h kg slam" style="--w:-0.3s;top:265px">40 kg · fine</div>
+<div class="h kg slam" style="--w:.45s;top:405px">60 kg · fine</div>
+<div class="h kg slam" style="--w:.9s;top:545px">80 kg · <span class="red">ouch</span></div>
+<div class="h stamp slam" style="--w:1.5s;font-size:98px;width:880px;margin-left:-460px;top:1180px;border-color:#fff;white-space:nowrap;padding:14px 0 26px;--r:-5deg">Knees hurt?</div>
+</div></div></div></div><div class="flash" style="--f:1.5s"></div>
+</div>
+<div class="scene" style="--s:2.8s;--d:2.3s;background:#111">
+<div class="disc pop" style="background:#06B6D4;--w:2.65s"></div><img class="pose" src="../../assets/poses/dumbbell.png" style="--ps:2.7s;--fx:700px;height:960px;left:262px;top:268px;--m:-1"><div class="h a pop" style="--w:2.70s;color:#fff;top:130px">Don't quit squats.</div><div class="h b pop" style="--w:2.85s;color:#EF2020;font-size:120px;top:1245px">Fix them.</div><div class="tg" style="top:1400px;background:#fff;color:#111"><span>#4 = the one nobody does ↓</span></div>
+</div>
+<div class="scene" style="--s:5.1s;--d:1.9s;background:#F5F3EE">
+<div class="disc pop" style="background:#06B6D4;--w:4.95s"></div><svg class="rig" id="r2" viewBox="0 0 1000 1000"></svg><div class="k">1/4</div><div class="h a pop" style="--w:5.00s;color:#111">Warm up first</div><div class="h b pop" style="--w:5.15s;color:#EF2020">2–3 light sets</div>
+</div>
+<div class="scene" style="--s:7.0s;--d:1.9s;background:#111">
+<div class="disc pop" style="background:#F5F3EE;--w:6.85s"></div><svg class="rig" id="r3" viewBox="0 0 1000 1000"></svg><div class="k">2/4</div><div class="h a pop" style="--w:6.90s;color:#fff">Knees follow toes</div><div class="h b pop" style="--w:7.05s;color:#06B6D4">Don't let them cave in</div>
+</div>
+<div class="scene" style="--s:8.9s;--d:1.9s;background:#EF2020">
+<div class="disc pop" style="background:#F5F3EE;--w:8.75s"></div><svg class="rig" id="r4" viewBox="0 0 1000 1000"></svg><div class="k">3/4</div><div class="h a pop" style="--w:8.80s;color:#fff">3 seconds down</div><div class="h b pop" style="--w:8.95s;color:#111">No bounce</div><div class="cnt pop" style="--w:8.95s;top:480px">1</div><div class="cnt pop" style="--w:9.40s;top:650px">2</div><div class="cnt pop" style="--w:9.85s;top:820px">3</div>
+</div>
+<div class="scene" style="--s:10.8s;--d:2.4s;background:#06B6D4">
+<div class="disc pop" style="background:#F5F3EE;--w:10.65s"></div><svg class="rig" id="r5" viewBox="0 0 1000 1000"></svg><div class="k">4/4</div><div class="h a pop" style="--w:10.70s;color:#111">Squat to a box</div><div class="h b pop" style="--w:10.85s;color:#fff">Stop before it hurts</div><div class="tg" style="top:1392px;background:#111;color:#fff">THE ONE NOBODY DOES</div>
+</div>
+<div class="scene" style="--s:13.2s;--d:2.3s;background:#F5F3EE">
+<div class="disc pop" style="background:#111;--w:13.05s"></div><img class="pose" src="../../assets/poses/thumbsup.png" style="--ps:13.1s;--fx:-700px;height:1010px;left:262px;top:255px"><div class="h a pop" style="--w:13.10s;color:#111">Squat strong again</div><div class="h b pop" style="--w:13.25s;color:#EF2020">@redguy.fit</div><div class="tg" style="top:1392px;background:#06B6D4;color:#111;font-size:36px">Lasting pain? See a physio</div>
+</div>
+<div class="wm" id="wm"><img src="../../assets/avatar.png"><div><span class="red">RED</span><span id="guy">GUY</span></div></div>
+<script>
+const R='#EF2020',K='#111',C='#06B6D4',O='stroke="#111" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"';
+const rad=d=>d*Math.PI/180, tr=(x,y,a)=>`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a.toFixed(2)})`;
+// side-view squat. d: 0 = standing, 1 = bottom (thighs about parallel)
+function squat(d,o){
+ const AX=470,AY=905,S=225,T=235,TO=285;
+ const a1=3+27*d,a2=-2-(o.deep||84)*d,a3=4+33*d;
+ const kx=AX+S*Math.sin(rad(a1)),ky=AY-S*Math.cos(rad(a1));
+ const hx=kx+T*Math.sin(rad(a2)),hy=ky-T*Math.cos(rad(a2));
+ const sx=hx+TO*Math.sin(rad(a3)),sy=hy-TO*Math.cos(rad(a3));
+ const leg=(dx,c,sh)=>`<g transform="translate(${dx} 0)">
+  <g transform="${tr(AX,AY,0)}"><path d="M-48 20 Q-52 -22 -14 -30 L30 -28 Q60 -6 112 4 Q130 12 128 38 L-46 38 Z" fill="${K}" ${O}/><path d="M-46 38 H128 V50 H-46Z" fill="${R}" ${O}/></g>
+  <g transform="${tr(AX,AY,a1)}"><path d="M-24 -8 C-30 -60 -70 -110 -46 -175 Q-40 -215 -34 -235 L34 -235 C42 -190 34 -110 22 -8 Z" fill="${c}" ${O}/></g>
+  <g transform="${tr(kx,ky,a2)}"><path d="M-36 14 C-50 -60 -66 -130 -62 -235 L58 -235 C66 -150 56 -60 36 12 Q0 34 -36 14Z" fill="${c}" ${O}/>
+   <path d="M-58 -105 C-64 -150 -66 -190 -64 -245 Q0 -285 62 -240 C66 -190 64 -150 58 -100 Z" fill="${sh}" ${O}/></g></g>`;
+ const p=o.plate||125;
+ const bx=sx-32*Math.cos(rad(a3)),by=sy+6-32*Math.sin(rad(a3));
+ const ua=a3+200-12*d;
+ let s='';
+ if(o.box){s+=`<g><rect x="192" y="${o.box}" width="210" height="${955-o.box}" rx="10" fill="#8a5a2b" ${O}/><path d="M207 ${o.box+45} H388" stroke="#111" stroke-width="6"/></g>`;}
+ s+=leg(46,'#B81414','#000');
+ s+=`<g transform="${tr(bx,by,0)}"><circle r="${p}" fill="#2b2b2b" ${O}/><circle r="${p*.72}" fill="none" stroke="#555" stroke-width="8"/></g>`;
+ s+=`<g transform="${tr(hx,hy,a3)}"><path d="M-58 25 C-66 -60 -84 -150 -78 -235 Q-70 -300 -18 -316 L30 -312 Q82 -270 78 -205 C72 -130 60 -60 58 25 Z" fill="${R}" ${O}/><path d="M22 -200 Q52 -178 74 -196 M34 -140 H60 M32 -95 H58" fill="none" ${O} stroke-width="6"/>
+  <path d="M-64 -12 L60 -12 L62 34 Q0 60 -64 34Z" fill="${K}" ${O}/>
+  <g transform="translate(16 -305) rotate(${(-a3*.75).toFixed(1)})"><path d="M-26 20 L-24 -30 L26 -30 L26 20Z" fill="${R}" ${O}/><path d="M-54 -78 C-56 -150 54 -156 58 -84 C60 -50 44 -14 22 -8 C-14 -4 -50 -30 -54 -78Z" fill="${R}" ${O}/><path d="M20 -76 L54 -88 Q54 -64 34 -60Z" fill="#22E0F5" stroke="#111" stroke-width="5"/></g></g>`;
+ s+=leg(0,R,K);
+ // near arm: elbow down, hand on the bar
+ const ex=sx+150*Math.sin(rad(ua)),ey=sy+30-150*Math.cos(rad(ua));
+ const hxn=bx+18,hyn=by+4;
+ const limb=(x1,y1,x2,y2,w)=>`<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${K}" stroke-width="${w+18}" stroke-linecap="round"/><path d="M${x1} ${y1} L${x2} ${y2}" stroke="${R}" stroke-width="${w}" stroke-linecap="round"/>`;
+ s+=limb(ex,ey,hxn,hyn,44)+limb(sx,sy+30,ex,ey,62);
+ s+=`<circle cx="${hxn}" cy="${hyn}" r="34" fill="${R}" ${O}/><circle cx="${bx-26}" cy="${by-6}" r="17" fill="#bbb" ${O}/>`;
+ if(o.pain){const q=o.pain;s+=`<g transform="${tr(kx+10,ky,0)}"><circle r="${50+40*q}" fill="none" stroke="${o.pc||R}" stroke-width="14" opacity="${1-q*.8}"/><g fill="#FFD21F" ${O}><path d="M78 -84 L128 -120 L112 -82 L150 -88 L92 -34 L106 -70Z"/><path transform="translate(34 96) scale(.8)" d="M78 -84 L128 -120 L112 -82 L150 -88 L92 -34 L106 -70Z"/></g></g>`;}
+ return s;}
+// front view, legs only: k = 0 knees caved in, 1 = knees over toes
+function front(k){
+ let s='';const good=k>.6;
+ for(const m of [-1,1]){const X=x=>500+m*x;
+  const hp=[88,300],kn=[70+175*k,560],an=[185,860];
+  const L=(p,q,w)=>`<path d="M${X(p[0])} ${p[1]} L${X(q[0])} ${q[1]}" stroke="${K}" stroke-width="${w+18}" stroke-linecap="round"/><path d="M${X(p[0])} ${p[1]} L${X(q[0])} ${q[1]}" stroke="${R}" stroke-width="${w}" stroke-linecap="round"/>`;
+  s+=`<g transform="translate(${X(an[0])} ${an[1]}) scale(${m} 1) rotate(-6)"><path d="M-46 -20 L40 -30 Q96 10 124 52 Q130 84 92 86 L-30 86 Q-62 84 -56 40Z" fill="${K}" ${O}/><path d="M-52 74 L122 74 L118 94 L-48 94Z" fill="${R}" ${O}/><path d="M6 8 L52 2 M16 30 L70 24" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>`;
+  s+=L(kn,an,84)+L(hp,kn,124);
+  const mx=hp[0]+(kn[0]-hp[0])*.5,my=430;
+  s+=`<path d="M${X(hp[0])} ${hp[1]} L${X(mx)} ${my}" stroke="${K}" stroke-width="158" stroke-linecap="butt"/>`;
+  s+=`<circle cx="${X(kn[0])}" cy="${kn[1]}" r="46" fill="${good?C:'#FFD21F'}" ${O}/>`;
+ }
+ s+=`<path d="M352 150 Q500 120 648 150 L672 350 Q500 420 328 350Z" fill="${K}" ${O}/><path d="M372 160 C366 100 360 60 350 10 L650 10 C640 60 634 100 628 160 Q500 190 372 160Z" fill="${R}" ${O}/><path d="M500 20 V130 M430 40 H478 M522 40 H570 M434 92 H478 M522 92 H566" ${O} stroke-width="7"/>`;
+ s+=good?`<g transform="translate(820 250)"><circle r="76" fill="${C}" ${O}/><path d="M-34 2 L-8 30 L38 -26" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></g>`
+        :`<g transform="translate(820 250)"><circle r="76" fill="${R}" ${O}/><path d="M-28 -28 L28 28 M28 -28 L-28 28" stroke="#fff" stroke-width="20" stroke-linecap="round"/></g>`;
+ return s;}
+const E=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)}, $=i=>document.getElementById(i);
+const wave=(t,p)=>.5-.5*Math.cos(2*Math.PI*t/p);
+const darks=[[2800,5100],[7000,8900]], reds=[[8900,10800]];
+window.setT=function(ms){document.getAnimations().forEach(a=>{a.pause();a.currentTime=ms;});
+ const t=ms/1000;
+ $('r1').innerHTML=squat(t<1.5?.15+.85*E(t/1.3):1-.06*Math.abs(Math.sin(t*22)),{plate:140,pain:t>.9?((t*2.2)%1)||.01:0});
+ $('r2').innerHTML=squat(wave(t-5.1,.95),{plate:70});
+ $('r3').innerHTML='<g transform="translate(70 85) scale(.86)">'+front(E((t-7.65)/.3))+'</g>';
+ $('r4').innerHTML=squat(E((t-8.95)/1.45),{plate:125});
+ $('r5').innerHTML=squat(E((t-10.9)/.9)*(t>12.3?1-E((t-12.3)/.8):1),{plate:110,deep:74,box:712});
+ $('guy').style.color=darks.some(([a,b])=>ms>=a&&ms<b)?'#fff':'#111';
+ const red=reds.some(([a,b])=>ms>=a&&ms<b)||ms<2800;
+ $('wm').style.cssText=red?'background:#F5F3EE;border-radius:60px;padding:8px 30px 8px 10px;left:70px':'';};
+document.fonts.load('80px "Archivo Black"').then(()=>document.querySelectorAll('.a,.b').forEach(e=>{const g=document.createRange();g.selectNodeContents(e);const c=e.style.animation;e.style.animation='none';const w=g.getBoundingClientRect().width;e.style.animation=c;if(w>880)e.style.fontSize=parseFloat(getComputedStyle(e).fontSize)*880/w+'px';}));
+window.setT(0);
+</script></body></html>
