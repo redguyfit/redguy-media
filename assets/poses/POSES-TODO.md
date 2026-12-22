@@ -44,7 +44,7 @@ Sheets: several poses on one transparent PNG can be split with `python3 -I tools
 
 ## Pull
 
-8. **lat-pulldown.png** — Lat pulldown. Seated at a pulldown machine, thighs under the pads, front three-quarter view.
+8. **lat-pulldown.png** (needed again 21 Dec for post 029 pulldowns; used muscle busts) — Lat pulldown. Seated at a pulldown machine, thighs under the pads, front three-quarter view.
    Wide grip, bar pulled down to the upper chest, chest up, elbows down and back.
 9. **pull-up.png** — Pull-up. Hanging from a bar, front view, overhand grip a bit wider than shoulders. Top of the rep:
    chin above the bar, legs straight or slightly crossed.
