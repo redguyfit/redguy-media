@@ -1,0 +1,108 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Archivo Black';src:url('../../tools/archivo-black.woff2') format('woff2');}
+*{box-sizing:border-box}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#F5F3EE;font-family:Inter,sans-serif;color:#111}
+.scene{position:absolute;inset:0;opacity:0;animation:show var(--d) linear var(--s) none}
+@keyframes show{from{opacity:1}to{opacity:1}}
+.h{font-family:'Archivo Black',sans-serif;text-transform:uppercase;line-height:1.05}
+.red{color:#EF2020}.cy{color:#06B6D4}
+.pop{animation:pop .35s cubic-bezier(.2,1.6,.4,1) var(--w) both}
+@keyframes pop{from{transform:scale(0);opacity:0}to{transform:none;opacity:1}}
+.wm{position:absolute;left:190px;bottom:330px;display:flex;align-items:center;gap:20px;z-index:5}
+.wm img{width:96px;height:96px}
+.wm div{font-family:'Archivo Black';font-size:40px}
+.bar{position:absolute;left:0;bottom:0;height:14px;background:#06B6D4;animation:bar 15.5s linear 0s both;z-index:6}
+@keyframes bar{from{width:0}to{width:1080px}}
+.shk{position:absolute;inset:0;animation:shake .28s linear var(--k) both}
+.shk.big{animation-name:shakebig;animation-duration:.4s}
+@keyframes shake{0%,100%{transform:none}20%{transform:translate(-14px,8px)}40%{transform:translate(12px,-10px)}60%{transform:translate(-8px,6px)}80%{transform:translate(6px,-4px)}}
+@keyframes shakebig{0%,100%{transform:none}15%{transform:translate(-30px,18px) rotate(-1deg)}35%{transform:translate(26px,-20px) rotate(1deg)}55%{transform:translate(-18px,12px)}75%{transform:translate(10px,-8px)}}
+.slam{animation:slam .25s cubic-bezier(.3,1.4,.5,1) var(--w) both}
+@keyframes slam{from{transform:scale(3) rotate(var(--r,0deg));opacity:0}to{transform:scale(1) rotate(var(--r,0deg));opacity:1}}
+.stamp{position:absolute;text-align:center;color:#EF2020;border:12px solid #EF2020;border-radius:24px;background:#111}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;animation:flash .18s linear var(--f) forwards;z-index:9}
+@keyframes flash{0%{opacity:.85}100%{opacity:0}}
+/* 031: "battery" layout. Headline card TOP with a round N/4 badge on its left edge, pose bottom-left, a big phone-style
+   battery bottom-right that drains in the hook (34% -> 2%) and charges fix after fix (2 -> 100%). Theme: always tired. */
+.pose{position:absolute;animation:rise .4s cubic-bezier(.2,1.4,.4,1) var(--ps) both;z-index:1}
+@keyframes rise{from{transform:translateY(300px) scaleX(var(--m,1));opacity:0}to{transform:translateY(0) scaleX(var(--m,1));opacity:1}}
+.card{position:absolute;left:150px;right:120px;top:170px;border-radius:34px;padding:34px 30px 42px 70px;text-align:left;font-size:76px;z-index:3;border:8px solid #111;transform:rotate(-1.5deg)}
+.num{position:absolute;left:-66px;top:50%;margin-top:-66px;width:132px;height:132px;border-radius:50%;border:7px solid #111;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black';font-size:44px;background:#06B6D4;color:#111;transform:rotate(1.5deg)}
+.pill{position:absolute;left:150px;right:120px;text-align:center;white-space:nowrap;font-family:'Archivo Black';font-size:34px;border-radius:999px;padding:16px 0;z-index:5}
+.wk{position:absolute;left:120px;font-size:84px;color:#fff;white-space:nowrap}
+.wk span{display:inline-block;background:#EF2020;padding:0 16px 6px;border-radius:14px;margin-left:10px}
+#bat{position:absolute;left:650px;top:860px;width:270px;height:560px;z-index:4}
+#bat .cap{position:absolute;left:85px;top:0;width:100px;height:38px;border:8px solid #111;border-bottom:none;border-radius:14px 14px 0 0;background:#111}
+#bat .body{position:absolute;left:0;top:34px;right:0;bottom:0;border:12px solid #111;border-radius:40px;background:#fff;overflow:hidden}
+#bat .fill{position:absolute;left:10px;right:10px;bottom:10px;border-radius:22px;background:#EF2020}
+#bat .pct{position:absolute;left:0;right:0;top:50%;margin-top:-50px;text-align:center;font-family:'Archivo Black';font-size:84px;line-height:100px;color:#111}
+#bat .bolt{position:absolute;left:50%;top:-6px;margin-left:-26px;font-size:56px;opacity:0}
+</style></head><body><div class="bar"></div>
+
+<div class="scene" style="--s:-0.01s;--d:2.81s;background:#111">
+ <div class="shk" style="--k:0s"><div class="shk" style="--k:.4s"><div class="shk" style="--k:.8s"><div class="shk big" style="--k:1.4s">
+  <div class="h wk slam" style="--w:-0.3s;top:170px;--r:-2deg">Mon ·<span>tired</span></div>
+  <div class="h wk slam" style="--w:.4s;top:330px;--r:2deg">Wed ·<span style="background:#06B6D4;color:#111">flat</span></div>
+  <div class="h wk slam" style="--w:.8s;top:490px;--r:-1deg">Fri ·<span>empty</span></div>
+  <div class="h stamp slam" style="--w:1.4s;font-size:100px;width:520px;left:70px;top:900px;padding:10px 0 22px;--r:-6deg">No<br>energy?</div>
+ </div></div></div></div><div class="flash" style="--f:1.4s"></div>
+</div>
+
+<div class="scene" style="--s:2.8s;--d:2.3s;background:#EF2020">
+ <div class="h card pop" style="--w:2.85s;background:#111;color:#fff;padding-left:40px">You're not lazy.<br><span class="cy">You're running<br>on empty.</span></div>
+ <img class="pose" src="../../assets/poses/thumbsdown.png" style="height:650px;top:820px;left:150px;--ps:2.80s;--m:-1">
+ <div class="pill pop" style="--w:3.40s;top:700px;background:#fff;color:#111;border:8px solid #111">#4 = the one nobody does ↓</div>
+</div>
+
+<div class="scene" style="--s:5.1s;--d:1.9s;background:#F5F3EE">
+ <div class="h card pop" style="--w:5.10s;background:#fff"><div class="num">1/4</div>Same bedtime.<br><span class="red">Every night.</span></div>
+ <img class="pose" src="../../assets/poses/crossed.png" style="height:700px;top:760px;left:150px;--ps:5.05s;--m:-1">
+</div>
+
+<div class="scene" style="--s:7.0s;--d:1.9s;background:#111">
+ <div class="h card pop" style="--w:7.00s;background:#06B6D4;color:#111"><div class="num" style="background:#fff">2/4</div>Eat carbs<br><span style="color:#fff">before you train.</span></div>
+ <img class="pose" src="../../assets/poses/eating.png" style="height:700px;top:760px;left:160px;--ps:6.95s">
+</div>
+
+<div class="scene" style="--s:8.9s;--d:1.9s;background:#06B6D4">
+ <div class="h card pop" style="--w:8.90s;background:#111;color:#fff"><div class="num" style="background:#EF2020;color:#fff">3/4</div>Drink water<br><span class="cy" style="color:#fff">all day.</span></div>
+ <img class="pose" src="../../assets/poses/point.png" style="height:700px;top:760px;left:150px;--ps:8.85s;--m:-1">
+</div>
+
+<div class="scene" style="--s:10.8s;--d:2.4s;background:#111">
+ <div class="h card pop" style="--w:10.85s;background:#EF2020;color:#fff;border-color:#fff"><div class="num">4/4</div>Take a light week.<br><span style="color:#111">Then go again.</span></div>
+ <div class="pill pop" style="--w:11.10s;top:700px;background:#06B6D4;color:#111;border:8px solid #fff">THE ONE THAT RECHARGES YOU</div>
+ <img class="pose" src="../../assets/poses/dumbbell.png" style="height:650px;top:820px;left:140px;--ps:10.75s">
+</div>
+
+<div class="scene" style="--s:13.2s;--d:2.3s;background:#F5F3EE">
+ <div class="h card pop" style="--w:13.20s;background:#111;color:#fff;padding-left:40px">Charged.<br><span class="red">Not drained.</span></div>
+ <img class="pose" src="../../assets/poses/shoulder-press-standing-2.png" style="height:640px;top:800px;left:120px;--ps:13.15s">
+ <div class="pill pop" style="--w:13.70s;top:520px;background:#EF2020;color:#fff;border:8px solid #111">FOLLOW @REDGUY.FIT</div>
+</div>
+
+<div id="bat"><div class="cap"></div><div class="body"><div class="fill"></div><div class="pct">2%</div></div><div class="bolt">⚡</div></div>
+
+<div class="wm" id="wm"><img src="../../assets/avatar.png"><div><span class="red">RED</span><span id="guy">GUY</span></div></div>
+<script>
+const darks=[[0,2800],[7000,8900],[10800,13200]];
+const reds=[[2800,5100]];
+// battery keyframes [ms, percent]
+const K=[[0,34],[400,34],[700,18],[1100,8],[1500,2],[5100,2],[5450,30],[7000,30],[7350,52],[8900,52],[9250,70],[10800,70],[11400,100],[15500,100]];
+const E=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)};
+function lv(ms){for(let i=0;i<K.length-1;i++){const[a,x1]=K[i],[b,x2]=K[i+1];if(ms<=b){return x1+(x2-x1)*E((ms-a)/(b-a||1));}}return K[K.length-1][1];}
+window.setT=function(ms){document.getAnimations().forEach(a=>{a.pause();a.currentTime=ms;});
+const b=document.getElementById('bat'),p=Math.round(lv(ms)),inner=560-34-24-20;
+const f=b.querySelector('.fill');f.style.height=Math.max(10,inner*p/100)+'px';
+f.style.background=p<40?'#EF2020':(p<100?'#06B6D4':'#06B6D4');
+b.querySelector('.pct').textContent=p+'%';b.querySelector('.pct').style.fontSize=p>=100?'62px':'84px';
+b.querySelector('.bolt').style.opacity=(ms>5100&&ms<13200&&Math.floor(ms/250)%2==0)||ms>=11400?1:0;
+const dk=darks.some(([a,c])=>ms>=a&&ms<c);
+b.querySelector('.cap').style.background=dk?'#fff':'#111';b.querySelector('.cap').style.borderColor=dk?'#fff':'#111';
+b.querySelector('.body').style.borderColor=dk?'#fff':'#111';
+document.getElementById('guy').style.color=dk?'#fff':'#111';
+document.querySelector('.wm .red').style.color=reds.some(([a,c])=>ms>=a&&ms<c)?'#fff':'#EF2020';};
+</script></body></html>
