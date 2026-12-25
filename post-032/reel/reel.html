@@ -1,0 +1,108 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Archivo Black';src:url('../../tools/archivo-black.woff2') format('woff2');}
+*{box-sizing:border-box}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#F5F3EE;font-family:Inter,sans-serif;color:#111}
+.scene{position:absolute;inset:0;opacity:0;animation:show var(--d) linear var(--s) none}
+@keyframes show{from{opacity:1}to{opacity:1}}
+.h{font-family:'Archivo Black',sans-serif;text-transform:uppercase;line-height:1.05}
+.red{color:#EF2020}.cy{color:#06B6D4}
+.pop{animation:pop .35s cubic-bezier(.2,1.6,.4,1) var(--w) both}
+@keyframes pop{from{transform:scale(0) rotate(var(--r,0deg));opacity:0}to{transform:rotate(var(--r,0deg));opacity:1}}
+.wm{position:absolute;left:190px;bottom:330px;display:flex;align-items:center;gap:20px;z-index:5}
+.wm img{width:96px;height:96px}
+.wm div{font-family:'Archivo Black';font-size:40px}
+.bar{position:absolute;left:0;bottom:0;height:14px;background:#EF2020;animation:bar 15.5s linear 0s both;z-index:6}
+@keyframes bar{from{width:0}to{width:1080px}}
+.shk{position:absolute;inset:0;animation:shake .28s linear var(--k) both}
+.shk.big{animation-name:shakebig;animation-duration:.4s}
+@keyframes shake{0%,100%{transform:none}20%{transform:translate(-14px,8px)}40%{transform:translate(12px,-10px)}60%{transform:translate(-8px,6px)}80%{transform:translate(6px,-4px)}}
+@keyframes shakebig{0%,100%{transform:none}15%{transform:translate(-30px,18px) rotate(-1deg)}35%{transform:translate(26px,-20px) rotate(1deg)}55%{transform:translate(-18px,12px)}75%{transform:translate(10px,-8px)}}
+.slam{animation:slam .25s cubic-bezier(.3,1.4,.5,1) var(--w) both}
+@keyframes slam{from{transform:scale(3) rotate(var(--r,0deg));opacity:0}to{transform:scale(1) rotate(var(--r,0deg));opacity:1}}
+.stamp{position:absolute;text-align:center;color:#EF2020;border:12px solid #EF2020;border-radius:24px;background:#111}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;animation:flash .18s linear var(--f) forwards;z-index:9}
+@keyframes flash{0%{opacity:.85}100%{opacity:0}}
+/* 032: "grip gauge" layout. Round dial gauge TOP-RIGHT (FOREARMS) whose needle drops in the hook and climbs fix after fix,
+   pose middle-left sliding in from the left, text card BOTTOM tilted +1.5deg with a square N/4 tag sitting on its top edge. */
+.pose{position:absolute;animation:slide .4s cubic-bezier(.2,1.4,.4,1) var(--ps) both;z-index:1}
+@keyframes slide{from{transform:translateX(-500px) scaleX(var(--m,1));opacity:0}to{transform:translateX(0) scaleX(var(--m,1));opacity:1}}
+.card{position:absolute;left:130px;right:120px;top:950px;border-radius:30px;padding:46px 40px 40px;text-align:left;font-size:74px;z-index:3;border:8px solid #111;--r:1.5deg}
+.num{position:absolute;left:40px;top:-58px;padding:10px 26px;border-radius:14px;border:7px solid #111;font-family:'Archivo Black';font-size:44px;background:#EF2020;color:#fff;transform:rotate(-4deg)}
+.pill{position:absolute;text-align:center;white-space:nowrap;font-family:'Archivo Black';font-size:34px;border-radius:999px;padding:16px 34px;z-index:5}
+.wk{position:absolute;left:110px;font-size:80px;color:#fff;white-space:nowrap}
+.wk span{display:inline-block;background:#EF2020;padding:0 16px 6px;border-radius:14px;margin-left:10px}
+#g{position:absolute;left:600px;top:150px;width:380px;height:300px;z-index:4}
+#g svg{position:absolute;inset:0}
+#g .lbl{position:absolute;left:0;right:0;top:232px;text-align:center;font-family:'Archivo Black';font-size:40px}
+</style></head><body><div class="bar"></div>
+
+<div class="scene" style="--s:-0.01s;--d:2.81s;background:#111">
+ <div class="shk" style="--k:0s"><div class="shk" style="--k:.4s"><div class="shk" style="--k:.8s"><div class="shk big" style="--k:1.4s">
+  <div class="h wk slam" style="--w:-0.3s;top:560px;--r:-2deg">T-shirt ·<span>thin</span></div>
+  <div class="h wk slam" style="--w:.4s;top:720px;--r:2deg">Watch ·<span style="background:#06B6D4;color:#111">loose</span></div>
+  <div class="h wk slam" style="--w:.8s;top:880px;--r:-1deg">Grip ·<span>weak</span></div>
+  <div class="h stamp slam" style="--w:1.4s;font-size:88px;width:760px;left:160px;top:1090px;padding:10px 0 22px;--r:-6deg">Thin<br>forearms?</div>
+ </div></div></div></div><div class="flash" style="--f:1.4s"></div>
+</div>
+
+<div class="scene" style="--s:2.8s;--d:2.3s;background:#06B6D4">
+ <div class="h card pop" style="--w:2.85s;background:#111;color:#fff">Your wrist is bone.<br><span class="red">Your forearm<br>is muscle.</span></div>
+ <img class="pose" src="../../assets/poses/crossed.png" style="height:600px;top:290px;left:110px;--ps:2.80s">
+ <div class="pill pop" style="--w:3.40s;top:1345px;left:150px;right:120px;background:#fff;color:#111;border:8px solid #111">#4 = the one that builds them ↓</div>
+</div>
+
+<div class="scene" style="--s:5.1s;--d:1.9s;background:#F5F3EE">
+ <div class="h card pop" style="--w:5.10s;background:#fff"><div class="num">1/4</div>Hammer curls.<br><span class="red">Thumbs up.</span></div>
+ <img class="pose" src="../../assets/poses/dumbbell.png" style="height:600px;top:290px;left:130px;--ps:5.05s;--m:-1">
+</div>
+
+<div class="scene" style="--s:7.0s;--d:1.9s;background:#111">
+ <div class="h card pop" style="--w:7.00s;background:#EF2020;color:#fff"><div class="num" style="background:#fff;color:#111">2/4</div>Reverse curls.<br><span style="color:#111">Palms down.</span></div>
+ <img class="pose" src="../../assets/poses/incline-curl.png" style="height:520px;top:350px;left:60px;--ps:6.95s">
+</div>
+
+<div class="scene" style="--s:8.9s;--d:1.9s;background:#EF2020">
+ <div class="h card pop" style="--w:8.90s;background:#fff;color:#111"><div class="num" style="background:#06B6D4;color:#111">3/4</div>Dead hang.<br><span class="red">Hold to failure.</span></div>
+ <img class="pose" src="../../assets/poses/point.png" style="height:600px;top:290px;left:130px;--ps:8.85s;--m:-1">
+</div>
+
+<div class="scene" style="--s:10.8s;--d:2.4s;background:#111">
+ <div class="h card pop" style="--w:10.85s;background:#06B6D4;color:#111;border-color:#fff"><div class="num">4/4</div>Carry heavy<br>dumbbells. <span style="color:#fff">Walk.</span></div>
+ <div class="pill pop" style="--w:11.10s;top:1345px;left:150px;right:120px;padding:16px 0;background:#EF2020;color:#fff;border:8px solid #fff">THE ONE THAT BUILDS THEM</div>
+ <img class="pose" src="../../assets/poses/muscle-forearms.png" style="height:620px;top:270px;left:250px;--ps:10.75s">
+</div>
+
+<div class="scene" style="--s:13.2s;--d:2.3s;background:#F5F3EE">
+ <div class="h card pop" style="--w:13.20s;background:#111;color:#fff">Grip it.<br><span class="cy">Grow it.</span></div>
+ <img class="pose" src="../../assets/poses/flex.png" style="height:600px;top:290px;left:110px;--ps:13.15s">
+ <div class="pill pop" style="--w:13.70s;top:1345px;left:150px;right:120px;padding:16px 0;background:#EF2020;color:#fff;border:8px solid #111">FOLLOW @REDGUY.FIT</div>
+</div>
+
+<div id="g"><svg viewBox="0 0 380 300">
+ <path id="trk" d="M40 220 A150 150 0 0 1 340 220" fill="none" stroke="#111" stroke-width="34" stroke-linecap="round"/>
+ <path d="M40 220 A150 150 0 0 1 340 220" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round"/>
+ <path id="arc" d="M40 220 A150 150 0 0 1 340 220" fill="none" stroke="#EF2020" stroke-width="20" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100"/>
+ <g id="ndl" transform="rotate(-90 190 220)"><polygon points="182,220 198,220 190,95" fill="#111" id="np"/></g>
+ <circle id="hub" cx="190" cy="220" r="22" fill="#111"/>
+</svg><div class="lbl" id="gl">FOREARMS</div></div>
+
+<div class="wm" id="wm"><img src="../../assets/avatar.png"><div><span class="red">RED</span><span id="guy">GUY</span></div></div>
+<script>
+const darks=[[0,2800],[7000,8900],[10800,13200]];
+const reds=[[8900,10800]];
+const K=[[0,45],[400,45],[700,30],[1100,15],[1500,3],[5100,3],[5450,28],[7000,28],[7350,50],[8900,50],[9250,72],[10800,72],[11400,100],[15500,100]];
+const E=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)};
+function lv(ms){for(let i=0;i<K.length-1;i++){const[a,x1]=K[i],[b,x2]=K[i+1];if(ms<=b){return x1+(x2-x1)*E((ms-a)/(b-a||1));}}return K[K.length-1][1];}
+window.setT=function(ms){document.getAnimations().forEach(a=>{a.pause();a.currentTime=ms;});
+const p=lv(ms),dk=darks.some(([a,c])=>ms>=a&&ms<c),fg=dk?'#fff':'#111';
+document.getElementById('ndl').setAttribute('transform',`rotate(${-90+180*p/100} 190 220)`);
+const arc=document.getElementById('arc');arc.setAttribute('stroke-dasharray',`${p} 100`);
+arc.setAttribute('stroke',p<40?'#EF2020':(reds.some(([a,c])=>ms>=a&&ms<c)?'#111':'#06B6D4'));
+document.getElementById('trk').setAttribute('stroke',fg);document.getElementById('np').setAttribute('fill',fg);
+document.getElementById('hub').setAttribute('fill',fg);document.getElementById('gl').style.color=fg;
+document.getElementById('guy').style.color=dk?'#fff':'#111';
+document.querySelector('.wm .red').style.color=reds.some(([a,c])=>ms>=a&&ms<c)?'#fff':'#EF2020';};
+</script></body></html>
