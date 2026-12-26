@@ -37,3 +37,4 @@ Pain topics: technique tips only + "Sharp or lasting pain → see a physio." Ins
 | 028 | Training for months, still look the same | INSEC | Hypertrophy | C. Quick checklist |
 | 029 | Pulldowns: arms do all the work | FEEL | Back | E. Try this next set |
 | 030 | Short guy? Look bigger with this | INSEC | Shoulders / Back | D. Myth vs truth |
+| 031 | Crunches hurt your neck, abs feel nothing | FEEL | Abs / Core | (Reel 033, added 25 Dec 2026: queue was empty) |

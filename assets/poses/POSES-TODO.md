@@ -89,3 +89,4 @@ Sheets: several poses on one transparent PNG can be split with `python3 -I tools
 31. **farmer-carry.png** (needed 14 Dec for post 017 grip; used dumbbell) — Walking, side three-quarter view, a heavy dumbbell in each hand at the sides, chest up, shoulders back, determined face.
 32. **dead-hang.png** (needed 14 Dec for post 017 grip; used flex) — Hanging from a black pull-up bar with straight arms, front view, feet off the ground, forearms tense.
 33. **push-up-fists.png** (needed 16 Dec for Reel 019 wrists; used dumbbell) — Push-up position, side three-quarter view, on closed fists (knuckles down), body straight, wrists straight in line with forearms.
+34. **crunch.png** (needed 25 Dec for Reel 033 neck on crunches; used crossed / muscle-abs) — Lying on the floor, side view, knees bent, arms crossed on the chest, shoulders curled up off the floor, chin slightly tucked, eyes up.
