@@ -39,3 +39,4 @@ Pain topics: technique tips only + "Sharp or lasting pain → see a physio." Ins
 | 030 | Short guy? Look bigger with this | INSEC | Shoulders / Back | D. Myth vs truth |
 | 031 | Crunches hurt your neck, abs feel nothing | FEEL | Abs / Core | (Reel 033, added 25 Dec 2026: queue was empty) |
 | 032 | Skinny calves in shorts | INSEC | Legs / Calves | (Reel 034, added 26 Dec 2026: queue was empty) |
+| 033 | RDLs: lower back burns, hamstrings feel nothing | FEEL | Legs / Hamstrings | (Reel 035, added 27 Dec 2026: queue was empty) |
