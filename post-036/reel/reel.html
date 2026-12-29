@@ -1,0 +1,113 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Archivo Black';src:url('../../tools/archivo-black.woff2') format('woff2');}
+*{box-sizing:border-box}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#F5F3EE;font-family:Inter,sans-serif;color:#111}
+.scene{position:absolute;inset:0;opacity:0;animation:show var(--d) linear var(--s) none}
+@keyframes show{from{opacity:1}to{opacity:1}}
+.h{font-family:'Archivo Black',sans-serif;text-transform:uppercase;line-height:1.05}
+.red{color:#EF2020}.cy{color:#06B6D4}
+.pop{animation:pop .35s cubic-bezier(.2,1.6,.4,1) var(--w) both}
+@keyframes pop{from{transform:scale(0) rotate(var(--r,0deg));opacity:0}to{transform:rotate(var(--r,0deg));opacity:1}}
+.wm{position:absolute;left:190px;bottom:330px;display:flex;align-items:center;gap:20px;z-index:5}
+.wm img{width:96px;height:96px}
+.wm div{font-family:'Archivo Black';font-size:40px}
+.bar{position:absolute;left:0;bottom:0;height:14px;background:#EF2020;animation:bar 15.5s linear 0s both;z-index:6}
+@keyframes bar{from{width:0}to{width:1080px}}
+.shk{position:absolute;inset:0;animation:shake .28s linear var(--k) both}
+.shk.big{animation-name:shakebig;animation-duration:.4s}
+@keyframes shake{0%,100%{transform:none}20%{transform:translate(-14px,8px)}40%{transform:translate(12px,-10px)}60%{transform:translate(-8px,6px)}80%{transform:translate(6px,-4px)}}
+@keyframes shakebig{0%,100%{transform:none}15%{transform:translate(-30px,18px) rotate(-1deg)}35%{transform:translate(26px,-20px) rotate(1deg)}55%{transform:translate(-18px,12px)}75%{transform:translate(10px,-8px)}}
+.slam{animation:slam .25s cubic-bezier(.3,1.4,.5,1) var(--w) both}
+@keyframes slam{from{transform:scale(3) rotate(var(--r,0deg));opacity:0}to{transform:scale(1) rotate(var(--r,0deg));opacity:1}}
+.stamp{position:absolute;text-align:center;color:#EF2020;border:12px solid #EF2020;border-radius:24px;background:#111}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;animation:flash .18s linear var(--f) forwards;z-index:9}
+@keyframes flash{0%{opacity:.85}100%{opacity:0}}
+/* 036: "split column + triceps ring" layout. Text in a colour column that slides in from the LEFT edge (square left, rounded
+   right), big outlined N/4 above it; pose BOTTOM-RIGHT rising from below; a ring gauge TOP-RIGHT labelled TRICEPS that
+   empties in the hook and fills fix after fix (cyan once over 40 %). */
+.col{position:absolute;left:0;top:490px;width:790px;padding:50px 50px 56px 90px;font-size:74px;z-index:3;background:var(--bg);color:var(--fg,#111);border-radius:0 44px 44px 0;border:10px solid var(--ln,#111);border-left:0;animation:slidel .35s cubic-bezier(.2,1.4,.4,1) var(--w) both}
+@keyframes slidel{from{transform:translateX(-860px)}to{transform:none}}
+.num{position:absolute;left:90px;top:320px;font-family:'Archivo Black';font-size:130px;line-height:1;color:transparent;-webkit-text-stroke:5px var(--st,#111);z-index:3}
+.pw{position:absolute;right:70px;bottom:250px;z-index:1}
+.pose{display:block;animation:rise .4s cubic-bezier(.2,1.5,.4,1) var(--ps) both}
+@keyframes rise{from{transform:translateY(500px) scaleX(var(--m,1));opacity:0}to{transform:translateY(0) scaleX(var(--m,1));opacity:1}}
+.pill{position:absolute;white-space:nowrap;font-family:'Archivo Black';font-size:34px;border-radius:999px;padding:16px 34px;z-index:5;left:90px}
+.wk{position:absolute;left:100px;font-size:78px;color:#fff;white-space:nowrap}
+.wk span{display:inline-block;background:#EF2020;padding:0 16px 6px;border-radius:14px;margin-left:10px}
+#ring{position:absolute;right:150px;top:150px;width:300px;height:300px;display:none;z-index:4}
+#ring svg{position:absolute;inset:0}
+#rl{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Archivo Black'}
+#rp{font-size:72px;line-height:1}#rt{font-size:30px;margin-top:6px}
+</style></head><body><div class="bar"></div>
+
+<div class="scene" style="--s:-0.01s;--d:2.81s;background:#111">
+ <div class="shk" style="--k:0s"><div class="shk" style="--k:.4s"><div class="shk" style="--k:.8s"><div class="shk big" style="--k:1.4s">
+  <div class="h wk slam" style="--w:-0.3s;top:560px;--r:-2deg">Curls ·<span>daily</span></div>
+  <div class="h wk slam" style="--w:.4s;top:720px;--r:1.5deg">Biceps ·<span>pumped</span></div>
+  <div class="h wk slam" style="--w:.8s;top:880px;--r:-1deg">Arms ·<span style="background:#06B6D4;color:#111">small</span></div>
+  <div class="h stamp slam" style="--w:1.4s;font-size:92px;width:780px;left:150px;top:1080px;padding:10px 0 22px;--r:-6deg">Still<br>small?</div>
+ </div></div></div></div><div class="flash" style="--f:1.4s"></div>
+</div>
+
+<div class="scene" style="--s:2.8s;--d:2.3s;background:#EF2020">
+ <div class="pw"><img class="pose" src="../../assets/poses/thumbsdown.png" style="height:760px;--ps:2.80s;--m:-1"></div>
+ <div class="h col" style="--w:2.85s;--bg:#111;--fg:#fff;--ln:#fff">Curls won't<br>fix it.<br><span class="cy">Triceps will.</span></div>
+ <div class="pill pop" style="--w:3.40s;top:1080px;background:#fff;color:#111;border:8px solid #111">#4 = the one nobody does ↓</div>
+</div>
+
+<div class="scene" style="--s:5.1s;--d:1.9s;background:#F5F3EE">
+ <div class="pw"><img class="pose" src="../../assets/poses/point.png" style="height:760px;--ps:5.05s"></div>
+ <div class="num pop" style="--w:5.15s;--st:#EF2020">1/4</div>
+ <div class="h col" style="--w:5.10s;--bg:#fff;--fg:#111;--ln:#111">Train triceps<br><span class="red">as much as<br>biceps.</span></div>
+</div>
+
+<div class="scene" style="--s:7.0s;--d:1.9s;background:#111">
+ <div class="pw"><img class="pose" src="../../assets/poses/triceps-pushdown.png" style="height:760px;--ps:6.95s;--m:-1"></div>
+ <div class="num pop" style="--w:7.05s;--st:#06B6D4">2/4</div>
+ <div class="h col" style="--w:7.00s;--bg:#06B6D4;--fg:#111;--ln:#fff">Pushdowns:<br><span style="color:#fff">elbows<br>pinned.</span></div>
+</div>
+
+<div class="scene" style="--s:8.9s;--d:1.9s;background:#06B6D4">
+ <div class="pw"><img class="pose" src="../../assets/poses/dips.png" style="height:760px;--ps:8.85s"></div>
+ <div class="num pop" style="--w:8.95s;--st:#111">3/4</div>
+ <div class="h col" style="--w:8.90s;--bg:#111;--fg:#fff;--ln:#111">Go heavy:<br><span class="cy">dips or<br>close-grip.</span></div>
+</div>
+
+<div class="scene" style="--s:10.8s;--d:2.4s;background:#111">
+ <div class="pw"><img class="pose" src="../../assets/poses/overhead-triceps.png" style="height:760px;--ps:10.75s;--m:-1"></div>
+ <div class="num pop" style="--w:10.85s;--st:#EF2020">4/4</div>
+ <div class="h col" style="--w:10.80s;--bg:#EF2020;--fg:#fff;--ln:#fff">Go overhead.<br><span style="color:#111">Stretch<br>them.</span></div>
+ <div class="pill pop" style="--w:11.10s;top:1080px;background:#fff;color:#111;border:8px solid #06B6D4">THE ONE THAT ADDS SIZE</div>
+</div>
+
+<div class="scene" style="--s:13.2s;--d:2.3s;background:#F5F3EE">
+ <div class="pw"><img class="pose" src="../../assets/poses/flex.png" style="height:760px;--ps:13.15s"></div>
+ <div class="h col" style="--w:13.20s;--bg:#111;--fg:#fff;--ln:#111">Bigger arms<br><span class="red">start at<br>the back.</span></div>
+ <div class="pill pop" style="--w:13.70s;top:1080px;background:#EF2020;color:#fff;border:8px solid #111">FOLLOW @REDGUY.FIT</div>
+</div>
+
+<div id="ring"><svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="124" fill="#fff" stroke="#111" stroke-width="10"/>
+<circle id="rbg" cx="150" cy="150" r="104" fill="none" stroke="#e5e2da" stroke-width="30"/>
+<circle id="rf" cx="150" cy="150" r="104" fill="none" stroke="#EF2020" stroke-width="30" stroke-linecap="round" transform="rotate(-90 150 150)" stroke-dasharray="0 999"/></svg>
+<div id="rl"><div id="rp">0%</div><div id="rt">TRICEPS</div></div></div>
+
+<div class="wm" id="wm"><img src="../../assets/avatar.png"><div><span class="red">RED</span><span id="guy">GUY</span></div></div>
+<script>
+const darks=[[0,2800],[7000,8900],[10800,13200]];
+const reds=[[2800,5100]];
+const steps=[[5100,35],[7000,60],[8900,80],[10800,100]];
+const C=2*Math.PI*104;
+window.setT=function(ms){document.getAnimations().forEach(a=>{a.pause();a.currentTime=ms;});
+const dk=darks.some(([a,c])=>ms>=a&&ms<c),rd=reds.some(([a,c])=>ms>=a&&ms<c);
+const r=document.getElementById('ring');r.style.display=(ms>=2800&&ms<13200)?'block':'none';
+const sc=Math.min(1,Math.max(0,(ms-2900)/250));r.style.transform='scale('+(ms<3150?sc:1)+')';
+let v=15,prev=15;for(const [t,p] of steps){if(ms>=t){prev=v;v=p;const k=Math.min(1,(ms-t-200)/350);if(k<1){v=prev+(p-prev)*Math.max(0,k);}}}
+document.getElementById('rf').setAttribute('stroke-dasharray',(C*v/100)+' 999');
+document.getElementById('rf').setAttribute('stroke',v>40?'#06B6D4':'#EF2020');
+document.getElementById('rp').textContent=Math.round(v)+'%';
+document.getElementById('guy').style.color=(dk||rd)?'#fff':'#111';
+document.querySelector('.wm .red').style.color=rd?'#111':'#EF2020';};
+</script></body></html>
