@@ -1,0 +1,111 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Archivo Black';src:url('../../tools/archivo-black.woff2') format('woff2');}
+*{box-sizing:border-box}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#F5F3EE;font-family:Inter,sans-serif;color:#111}
+.scene{position:absolute;inset:0;opacity:0;animation:show var(--d) linear var(--s) none}
+@keyframes show{from{opacity:1}to{opacity:1}}
+.h{font-family:'Archivo Black',sans-serif;text-transform:uppercase;line-height:1.05}
+.red{color:#EF2020}.cy{color:#06B6D4}
+.pop{animation:pop .35s cubic-bezier(.2,1.6,.4,1) var(--w) both}
+@keyframes pop{from{transform:scale(0) rotate(var(--r,0deg));opacity:0}to{transform:rotate(var(--r,0deg));opacity:1}}
+.wm{position:absolute;left:190px;bottom:330px;display:flex;align-items:center;gap:20px;z-index:5}
+.wm img{width:96px;height:96px}
+.wm div{font-family:'Archivo Black';font-size:40px}
+.bar{position:absolute;left:0;bottom:0;height:14px;background:#EF2020;animation:bar 15.5s linear 0s both;z-index:6}
+@keyframes bar{from{width:0}to{width:1080px}}
+.shk{position:absolute;inset:0;animation:shake .28s linear var(--k) both}
+.shk.big{animation-name:shakebig;animation-duration:.4s}
+@keyframes shake{0%,100%{transform:none}20%{transform:translate(-14px,8px)}40%{transform:translate(12px,-10px)}60%{transform:translate(-8px,6px)}80%{transform:translate(6px,-4px)}}
+@keyframes shakebig{0%,100%{transform:none}15%{transform:translate(-30px,18px) rotate(-1deg)}35%{transform:translate(26px,-20px) rotate(1deg)}55%{transform:translate(-18px,12px)}75%{transform:translate(10px,-8px)}}
+.slam{animation:slam .25s cubic-bezier(.3,1.4,.5,1) var(--w) both}
+@keyframes slam{from{transform:scale(3) rotate(var(--r,0deg));opacity:0}to{transform:scale(1) rotate(var(--r,0deg));opacity:1}}
+.stamp{position:absolute;text-align:center;color:#EF2020;border:12px solid #EF2020;border-radius:24px;background:#111}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;animation:flash .18s linear var(--f) forwards;z-index:9}
+@keyframes flash{0%{opacity:.85}100%{opacity:0}}
+/* 037: "spirit level + sticker card" layout. A spirit level across the TOP whose bubble drifts from ARCHED (left, red) to
+   NEUTRAL (centre, cyan) fix after fix; pose LEFT swinging in on a pivot; text on a wide card in the lower half, tilted +1.5deg,
+   thick top stripe in the accent colour; N/4 as a round sticker overlapping the card's top-right corner; pills right of the pose. */
+.card{position:absolute;left:80px;top:1010px;width:920px;padding:46px 56px 50px;font-size:76px;z-index:3;background:var(--bg);color:var(--fg,#111);border:10px solid var(--ln,#111);border-top:34px solid var(--ac,#EF2020);border-radius:22px;--r:1.5deg;animation:cardin .35s cubic-bezier(.2,1.4,.4,1) var(--w) both}
+@keyframes cardin{from{transform:translateY(420px) rotate(8deg);opacity:0}to{transform:rotate(var(--r));opacity:1}}
+.stk{position:absolute;right:50px;top:930px;width:190px;height:190px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black';font-size:64px;z-index:4;background:var(--sb);color:var(--sf);border:9px solid var(--sl,#111);--r:-12deg}
+.pw{position:absolute;left:40px;top:340px;z-index:1}
+.pose{display:block;transform-origin:50% 100%;animation:swing .45s cubic-bezier(.2,1.5,.4,1) var(--ps) both}
+@keyframes swing{from{transform:translateX(-520px) rotate(-25deg) scaleX(var(--m,1));opacity:0}to{transform:scaleX(var(--m,1));opacity:1}}
+.pill{position:absolute;font-family:'Archivo Black';font-size:40px;line-height:1.15;border-radius:36px;padding:20px 30px;z-index:5;right:60px;width:470px;text-align:center}
+.wk{position:absolute;left:100px;font-size:80px;color:#fff;white-space:nowrap}
+.wk span{display:inline-block;background:#EF2020;padding:0 16px 6px;border-radius:14px;margin-left:10px}
+#lvl{position:absolute;left:90px;top:120px;width:900px;height:190px;display:none;z-index:4;background:#fff;border:10px solid #111;border-radius:30px}
+#tube{position:absolute;left:40px;right:40px;top:70px;height:76px;border-radius:40px;background:#e9f9fb;border:6px solid #111;overflow:hidden}
+#tube i{position:absolute;top:0;bottom:0;width:6px;background:#111}
+#bub{position:absolute;top:8px;width:150px;height:48px;border-radius:30px;border:5px solid #111}
+#ll{position:absolute;left:0;right:0;top:12px;text-align:center;font-family:'Archivo Black';font-size:38px;line-height:1}
+</style></head><body><div class="bar"></div>
+
+<div class="scene" style="--s:-0.01s;--d:2.81s;background:#111">
+ <div class="shk" style="--k:0s"><div class="shk" style="--k:.4s"><div class="shk" style="--k:.8s"><div class="shk big" style="--k:1.4s">
+  <div class="h wk slam" style="--w:-0.3s;top:560px;--r:-2deg">Press ·<span>up</span></div>
+  <div class="h wk slam" style="--w:.4s;top:720px;--r:1.5deg">Ribs ·<span>out</span></div>
+  <div class="h wk slam" style="--w:.8s;top:880px;--r:-1deg">Low back ·<span style="background:#06B6D4;color:#111">ouch</span></div>
+  <div class="h stamp slam" style="--w:1.4s;font-size:104px;width:780px;left:150px;top:1090px;padding:20px 0 30px;--r:-6deg">Arching?</div>
+ </div></div></div></div><div class="flash" style="--f:1.4s"></div>
+</div>
+
+<div class="scene" style="--s:2.8s;--d:2.3s;background:#EF2020">
+ <div class="pw"><img class="pose" src="../../assets/poses/thumbsdown.png" style="height:640px;--ps:2.80s"></div>
+ <div class="pill pop" style="--w:3.40s;top:560px;background:#fff;color:#111;border:8px solid #111">#4 = the squeeze nobody uses ↓</div>
+ <div class="h card" style="--w:2.85s;--bg:#111;--fg:#fff;--ln:#111;--ac:#fff">That's not<br>a press.<br><span class="cy">It's a backbend.</span></div>
+</div>
+
+<div class="scene" style="--s:5.1s;--d:1.9s;background:#F5F3EE">
+ <div class="pw"><img class="pose" src="../../assets/poses/shoulder-press-standing-2.png" style="height:600px;--ps:5.05s"></div>
+ <div class="h card" style="--w:5.10s;--bg:#fff;--fg:#111;--ln:#111;--ac:#EF2020">Ribs down.<br><span class="red">Don't lean<br>back.</span></div>
+ <div class="h stk pop" style="--w:5.20s;--sb:#EF2020;--sf:#fff">1/4</div>
+</div>
+
+<div class="scene" style="--s:7.0s;--d:1.9s;background:#111">
+ <div class="pw"><img class="pose" src="../../assets/poses/crossed.png" style="height:640px;--ps:6.95s;--m:-1"></div>
+ <div class="h card" style="--w:7.00s;--bg:#06B6D4;--fg:#111;--ln:#fff;--ac:#111">Brace abs<br><span style="color:#fff">before<br>every rep.</span></div>
+ <div class="h stk pop" style="--w:7.10s;--sb:#fff;--sf:#111;--sl:#06B6D4">2/4</div>
+</div>
+
+<div class="scene" style="--s:8.9s;--d:1.9s;background:#06B6D4">
+ <div class="pw"><img class="pose" src="../../assets/poses/seated-press.png" style="height:560px;--ps:8.85s;--m:-1"></div>
+ <div class="h card" style="--w:8.90s;--bg:#111;--fg:#fff;--ln:#111;--ac:#06B6D4">Still arching?<br><span class="cy">Sit. Back<br>on the pad.</span></div>
+ <div class="h stk pop" style="--w:9.00s;--sb:#111;--sf:#06B6D4;--sl:#fff">3/4</div>
+</div>
+
+<div class="scene" style="--s:10.8s;--d:2.4s;background:#111">
+ <div class="pw"><img class="pose" src="../../assets/poses/shoulder-press-standing.png" style="height:600px;--ps:10.75s;--m:-1"></div>
+ <div class="pill pop" style="--w:11.10s;top:560px;background:#fff;color:#111;border:8px solid #06B6D4">THE ONE THAT LOCKS YOUR BACK</div>
+ <div class="h card" style="--w:10.80s;--bg:#EF2020;--fg:#fff;--ln:#fff;--ac:#111">Squeeze<br>your glutes.<br><span style="color:#111">Hard.</span></div>
+ <div class="h stk pop" style="--w:10.90s;--sb:#06B6D4;--sf:#111">4/4</div>
+</div>
+
+<div class="scene" style="--s:13.2s;--d:2.3s;background:#F5F3EE">
+ <div class="pw"><img class="pose" src="../../assets/poses/thumbsup.png" style="height:640px;--ps:13.15s;--m:-1"></div>
+ <div class="pill pop" style="--w:13.70s;top:560px;background:#EF2020;color:#fff;border:8px solid #111">FOLLOW @REDGUY.FIT</div>
+ <div class="h card" style="--w:13.20s;--bg:#111;--fg:#fff;--ln:#111;--ac:#EF2020">Ribs down.<br>Glutes tight.<br><span class="red">Press.</span></div>
+</div>
+
+<div id="lvl"><div id="ll">BACK: <span id="lt">ARCHED</span></div><div id="tube"><i style="left:calc(50% - 85px)"></i><i style="left:calc(50% + 79px)"></i><div id="bub"></div></div></div>
+
+<div class="wm" id="wm"><img src="../../assets/avatar.png"><div><span class="red">RED</span><span id="guy">GUY</span></div></div>
+<script>
+const darks=[[0,2800],[7000,8900],[10800,13200]];
+const reds=[[2800,5100]];
+const steps=[[5100,22],[7000,34],[8900,43],[10800,50]];
+window.setT=function(ms){document.getAnimations().forEach(a=>{a.pause();a.currentTime=ms;});
+const dk=darks.some(([a,c])=>ms>=a&&ms<c),rd=reds.some(([a,c])=>ms>=a&&ms<c);
+const L=document.getElementById('lvl');L.style.display=(ms>=2800&&ms<13200)?'block':'none';
+const sc=Math.min(1,Math.max(0,(ms-2850)/250));L.style.transform='scale('+(ms<3100?sc:1)+')';
+let v=4,prev=4;for(const [t,p] of steps){if(ms>=t){prev=v;v=p;const k=Math.min(1,(ms-t-200)/450);if(k<1){v=prev+(p-prev)*Math.max(0,k);}}}
+const tw=788, bw=150;
+const b=document.getElementById('bub');b.style.left=((tw-bw)*v/100)+'px';
+const ok=v>=49;b.style.background=ok?'#06B6D4':'#EF2020';
+const lt=document.getElementById('lt');lt.textContent=ok?'NEUTRAL':'ARCHED';lt.style.color=ok?'#06B6D4':'#EF2020';
+document.getElementById('guy').style.color=(dk||rd)?'#fff':'#111';
+document.querySelector('.wm .red').style.color=rd?'#111':'#EF2020';};
+</script></body></html>
