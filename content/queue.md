@@ -42,3 +42,4 @@ Pain topics: technique tips only + "Sharp or lasting pain → see a physio." Ins
 | 033 | RDLs: lower back burns, hamstrings feel nothing | FEEL | Legs / Hamstrings | (Reel 035, added 27 Dec 2026: queue was empty) |
 | 034 | Small arms? It's your triceps | INSEC | Arms / Triceps | (Reel 036, added 28 Dec 2026: queue was empty) |
 | 035 | Overhead press: lower back arches and aches | FEEL | Shoulders / Lower back | (Reel 037, added 29 Dec 2026: queue was empty) |
+| 036 | Thin neck while arms and chest grow | INSEC | Neck / Traps | (Reel 038, added 30 Dec 2026: queue was empty) |
